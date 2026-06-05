@@ -45,7 +45,7 @@ h1{
 }
 .hero-content, .hero-image {
     flex: 1 1 400px;
-    background:"C:\Users\USER\Pictures\1_20260416_101605_0000.png"; 
+     
 }
 .hero-content h1 {
     font-size: 2.5rem;
@@ -100,7 +100,7 @@ h1{
     transform: translateY(-5px);
 }
 .card-img img {
-    width: 440px;
+    width: 550Px;
     height: 330px;
     object-fit: cover;
     overflow: hidden;
